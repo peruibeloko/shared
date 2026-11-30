@@ -1,63 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/folder_type_shared.svg" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link
+      rel="shortcut icon"
+      href="https://carlinhos.dev/assets/eu.svg"
+      type="image/x-icon"
+    />
     <link rel="stylesheet" href="./index.css" />
-    <script src="./components/CodeSnippet/CodeSnippet.js" defer type="module"></script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <script
+      src="./components/CodeSnippet/CodeSnippet.js"
+      defer
+      type="module"
+    ></script>
     <title>Shared</title>
   </head>
   <body>
-    <h1>Shared Files</h1>
-    <p>This website hosts files I use across many different projects, and contain GitHub Actions workflows, stylesheets and themes, WebComponents and more.</p>
-    <p>Feel free to use whatever you like, but be aware that the contents here may change at any time</p>
-    <p>The styling is provided by my standard theme, available below</p>
-    <section>
-      <h2>Usage</h2>
-      <section>
-        <h3>Stylesheets</h3>
-        <p>Just add the URL for the stylesheet in your <code>&lt;head&gt;</code> tag or <code>@import</code> it directly in your CSS file</p>
-      </section>
-      <section>
-        <h3>Workflows</h3>
-        <p>Copy the content from your corresponding code snippet and paste it in your <code>.github/workflows/[workflow_filename].yaml</code> folder</p>
-        <p>Don't forget to set your Vite config <code>base</code> path to <code>'./'</code></p>
+    <header>
+      <h1>Shared Files</h1>
+      <p>
+        This website hosts files I use across many different projects, and
+        contain GitHub Actions workflows, stylesheets and themes, custom
+        elements and more.
+      </p>
+      <p>
+        Feel free to use whatever you like, but be aware that the contents here
+        may change at any time
+      </p>
+    </header>
+
+    <main>
+      <article>
+        <h2>Stylesheets</h2>
+        <p>
+          Just add the URL for the stylesheet in your
+          <code>&lt;head&gt;</code> tag or <code>@import</code> it directly in
+          your CSS file
+        </p>
         <ul>
-        <li>
-          <a href="./.github/workflows/vue.yml" target="_blank">Vue SPA</a>
-          <code-snippet src="./usage/vue.yml" lang="yaml" />
-        </li>
-        <li>
-          <a href="./.github/workflows/nuxt.yml" target="_blank">Nuxt SSG</a>
-          <code-snippet src="./usage/nuxt.yml" lang="yaml" />
-        </li>
-      </ul>
-      </section>
-    </section>
-    <section>
-      <h2>Stylesheets</h2>
-      <ul>
-        <li>
-          <a href="./styles/gruvbox.css" target="_blank">gruvbox.css</a>
-          <p>
-            <a href="https://github.com/morhetz/gruvbox" target="_blank">Gruvbox</a> colors specified as variables with semantic names,
-            as described by the author
-          </p>
-        </li>
-        <li>
-          <a href="./styles/theme.css" target="_blank">theme.css</a>
-          <p>
-            Standard theme for personal projects.
+          <li>
+            <a href="./styles/gruvbox.css" target="_blank">gruvbox.css</a>
+            <p>
+              <a href="https://github.com/morhetz/gruvbox" target="_blank"
+                >Gruvbox</a
+              >
+              colors specified as variables with semantic names, as described by
+              the author
+            </p>
+          </li>
+          <li>
+            <a href="./styles/theme.css" target="_blank">theme.css</a>
+            <p>Standard theme for personal projects.</p>
             <ul>
-              <li>Gruvbox for colors, separated as text, background, primary, secondary and accent</li>
-              <li>Archivo, Sora and JetBrains Mono for typefaces -- Major Third scaling (1.25)</li>
+              <li>
+                Gruvbox for colors, separated as text, background, primary,
+                secondary and accent
+              </li>
+              <li>
+                Iosevka Charon as the typeface (both regular spacing and mono)
+                -- Major Third scaling (1.25)
+              </li>
               <li>5 spacing variables using Perfect Fourth scaling (1.33)</li>
             </ul>
-          </p>
-        </li>
-      </ul>
-    </section>
+          </li>
+        </ul>
+      </article>
+      <article>
+        <h2>Workflows</h2>
+        <p>
+          Copy the content from your corresponding code snippet and paste it in
+          your
+          <code>.github/workflows/[workflow_filename].yaml</code> folder
+        </p>
+        <p>
+          Don't forget to set your Vite config <code>base</code> path to
+          <code>'./'</code>
+        </p>
+        <ul class="workflows">
+          <li>
+            <details>
+              <summary>
+                <a href="./.github/workflows/vue.yml" target="_blank"
+                  >Vue SPA</a
+                >
+              </summary>
+              <code-snippet src="./usage/vue.yml" lang="yaml"></code-snippet>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>
+                <a href="./.github/workflows/nuxt.yml" target="_blank"
+                  >Nuxt SSG</a
+                >
+              </summary>
+              <code-snippet src="./usage/nuxt.yml" lang="yaml"></code-snippet>
+            </details>
+          </li>
+        </ul>
+      </article>
+    </main>
   </body>
 </html>

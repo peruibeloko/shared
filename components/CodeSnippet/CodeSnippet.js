@@ -10,8 +10,7 @@ class CodeSnippet extends HTMLElement {
     const shadow = this.attachShadow({ mode: 'open' });
 
     const parser = new DOMParser();
-    const templateContents = await fetch('./components/CodeSnippet/template.html').then(d => d.text());
-
+    const templateContents = await fetch(import.meta.resolve('./template.html')).then(d => d.text());
     const template = parser.parseFromString(templateContents, 'text/html');
 
     // fetch source file and add it to inner code element
@@ -29,7 +28,7 @@ class CodeSnippet extends HTMLElement {
 
     const copyButton = template.querySelector('button');
     if (!copyButton) return;
-    
+
     const label = copyButton?.querySelector('span');
     if (!label) return;
 
@@ -38,7 +37,7 @@ class CodeSnippet extends HTMLElement {
       copyButton.classList.add('check');
       const prevText = label.innerText;
       label.innerText = 'check';
-      
+
       setTimeout(() => {
         copyButton.classList.remove('check')
         label.innerText = prevText;

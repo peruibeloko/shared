@@ -1,7 +1,6 @@
 @import url('https://carlinhos.dev/shared/styles/gruvbox.css');
-@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
 
 :root {
   /** Colors **/
@@ -12,9 +11,8 @@
   --color__accent: var(--yellow);
 
   /** Fonts **/
-  --font__heading: 'Sora', sans-serif;
-  --font__body: 'Archivo', sans-serif;
-  --font__monospace: 'JetBrains Mono', monospace;
+  --font: 'Iosevka Charon', ui-monospace;
+  --font__mono: 'Iosevka Charon Mono', monospace;
 
   --type-scale: 1.25; /*? Major Third ?*/
 
